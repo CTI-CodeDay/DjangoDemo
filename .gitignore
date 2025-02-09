@@ -1,0 +1,7 @@
+# created by virtualenv automatically
+
+# added
+lib/
+__pycache__/
+*.pyc
+.env
