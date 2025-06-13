@@ -1,1 +1,1 @@
-# DjangoDemo
+# Emad's DjangoDemo
