@@ -1,0 +1,5 @@
+{
+  "image": "mcr.microsoft.com/devcontainers/python:0-3.7-bullseye",
+  "postCreateCommand": "python3 -m pip install --upgrade pip && pip install 'django==2.1.7'"
+}
+
