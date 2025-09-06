@@ -25,7 +25,20 @@ SECRET_KEY = "django-insecure-6%p4wr3o_a#n*hg1q1%%d_*)@wguqrdbq@))u7n^sjnfr-)53-
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    "localhost",
+    "127.0.0.1",
+    "obscure-space-guide-q79vwgwxjrw6f9pr7-8000.app.github.dev",
+]
+
+# Origins allowed for CSRF POST requests
+CSRF_TRUSTED_ORIGINS = [
+    "http://localhost:8000",
+    "http://127.0.0.1:8000",
+    "https://obscure-space-guide-q79vwgwxjrw6f9pr7-8000.app.github.dev",
+]
+
+
 
 
 # Application definition
@@ -41,6 +54,8 @@ INSTALLED_APPS = [
     # third party
 
     # own
+    'products',
+    'pages',
 ]
 
 MIDDLEWARE = [
