@@ -1,0 +1,6 @@
+# created by virtualenv automatically
+/bin
+py*
+CACHE*
+db.sqlite3
+__py*
