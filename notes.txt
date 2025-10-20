@@ -1,0 +1,26 @@
+source .venv38/bin/activate - will activate the venv (for me)
+pip freeze - will show all of the currently installed packages
+django-admin startproject name path/ - will create a new project at a given address
+python manage.py runserver - will start up our server
+python manage.py migrate - will start up our DB and sync our settings with the project
+apps - just refers to smaller subsections of the greater webpage, an url like ilovedogs.com/poodles
+python manage.py createsuperuser - creates an "admin" user
+python manage.py startapp name - creates an app, we can navigate to the app's models.py to begin working on it.
+--->Here, we might want an object oriented approach and use classes to encapsulate objects. 
+--->Eventually, we will want to map their data to our DB, which is easily done through...
+models - models are imported from django and are representative of database tables; they simply describe one kind of data within your app.
+--->That is, each class attribute is really just a column in that table. They provide methods to fill and use data within DB tables.
+--->As such, they come with options like CharField(), EmailField(), DateField(), etc. Simply templates, each with arguments that may be
+--->passed to them in order to further specify their properties. Of course, to use them, the python class we wind up declaring will have
+--->to inherit from the models class.
+python manage.py makemigrations - simply prepares the steps to migrate data to the db, ~~ALWAYS RUN BEFORE MIGRATE~~
+--->When starting over, make sure to DELETE all files under the migrations repo except __init__.py
+admin.site.register(Product) - After adding a model, we register it in main by importing the class and running this line
+python manage.py shell - allows us to use the shell commands in relation to this CharField
+Product.objects.create(params) - creates an object, though you must fill in the params
+Adding fields - When adding a new field, past items may not have data for this field. As such, you will need to either initialize
+--->the item as null (so empty) or give it a value of default=''
+--->null can allow the db to be empty, while blank just makes the field required or not
+from django.http import HttpResponse - library used to interpret strings of html code and display them properly
+--->To add an url, you must import the desired file into the urls.py file and do path('thing', views.home, name = 'home') where we desired
+--->from pages import views
