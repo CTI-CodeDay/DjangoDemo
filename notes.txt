@@ -14,3 +14,13 @@ models - models are imported from django and are representative of database tabl
 --->passed to them in order to further specify their properties. Of course, to use them, the python class we wind up declaring will have
 --->to inherit from the models class.
 python manage.py makemigrations - simply prepares the steps to migrate data to the db, ~~ALWAYS RUN BEFORE MIGRATE~~
+--->When starting over, make sure to DELETE all files under the migrations repo except __init__.py
+admin.site.register(Product) - After adding a model, we register it in main by importing the class and running this line
+python manage.py shell - allows us to use the shell commands in relation to this CharField
+Product.objects.create(params) - creates an object, though you must fill in the params
+Adding fields - When adding a new field, past items may not have data for this field. As such, you will need to either initialize
+--->the item as null (so empty) or give it a value of default=''
+--->null can allow the db to be empty, while blank just makes the field required or not
+from django.http import HttpResponse - library used to interpret strings of html code and display them properly
+--->To add an url, you must import the desired file into the urls.py file and do path('thing', views.home, name = 'home') where we desired
+--->from pages import views
