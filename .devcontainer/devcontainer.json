@@ -1,0 +1,9 @@
+{
+  "name": "Python 3.8 Environment",
+  "image": "mcr.microsoft.com/devcontainers/python:3.8",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python", "ms-toolsai.jupyter"]
+    }
+  }
+}
