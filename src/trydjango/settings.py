@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     #third party apps
     
     #own
+    'products',
 ]
 
 MIDDLEWARE = [
