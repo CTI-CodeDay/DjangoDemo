@@ -1,15 +1,17 @@
-# Virtual environment
+# Python virtual environment
 bin/
 include/
 lib/
 lib64/
 pyvenv.cfg
 
-# Django
-db.sqlite3
+# Python
 __pycache__/
 *.pyc
 
-# OS / Editor
-.DS_Store
-.vscode/
+# Django
+db.sqlite3
+
+# Tools / editors
+.python-version
+lib64
