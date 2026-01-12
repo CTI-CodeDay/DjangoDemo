@@ -1,23 +1,15 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-*$py.class
-
 # Virtual environment
 bin/
+include/
 lib/
 lib64/
 pyvenv.cfg
-.python-version
 
-# Django database
+# Django
 db.sqlite3
+__pycache__/
+*.pyc
 
-# Django static / media files
-staticfiles/
-media/
-
-# IDE / editor settings
+# OS / Editor
+.DS_Store
 .vscode/
-.idea/
-*.swp
